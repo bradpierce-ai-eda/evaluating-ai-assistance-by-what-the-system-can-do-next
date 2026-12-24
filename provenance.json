@@ -1,0 +1,17 @@
+{
+  "publication": "https://zenodo.org/records/25581675",
+  "doi": "10.5281/zenodo.25581675",
+  "pdf": {
+    "filename": "evaluating-ai-assistance-by-what-the-system-can-do-next.pdf",
+    "sha256": "db9dfe85a2dc144914dcdc6cb7ae621303c01524cb0b77c60742ee050e596e7f",
+    "md5": "305312f88846f24d7947c2b6747f0c54",
+    "bytes": 618943,
+    "pages": 22
+  },
+  "generation_date": "2026-12-23",
+  "source_method": "Authorized native publication blocks and literal hyperlink targets were verified against the downloaded Zenodo PDF. Full text matched in publication order after whitespace and Unicode extraction normalization.",
+  "presentation_changes": "Static HTML places the actual author and publication date followed by the complete abstract before the relevance aside; the publication’s original AI collaboration, contribution and rights disclosures remain in the publication body. The table is represented as Markdown and semantic HTML.",
+  "source_validation": "22 references, one table, 23 distinct original hyperlink destinations; no figures; immutable PDF.",
+  "bibliography_method": "Published author-date reference strings retained and independently normalized into a frozen dataset. Absent fields are omitted.",
+  "license": "CC BY-NC 4.0"
+}

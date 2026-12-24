@@ -1,0 +1,672 @@
+[
+  {
+    "id": "f192_ref_001",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Linda",
+        "family": "Argote"
+      },
+      {
+        "given": "Yuqing",
+        "family": "Ren"
+      }
+    ],
+    "title": "Transactive Memory Systems: A Microfoundation of Dynamic Capabilities",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/j.1467-6486.2012.01077.x",
+    "container-title": "Journal of Management Studies",
+    "volume": "49",
+    "issue": "8",
+    "page": "1375–1382",
+    "DOI": "10.1111/j.1467-6486.2012.01077.x"
+  },
+  {
+    "id": "f192_ref_002",
+    "type": "paper-conference",
+    "author": [
+      {
+        "given": "Shreya",
+        "family": "Chappidi"
+      },
+      {
+        "given": "Jatinder",
+        "family": "Singh"
+      },
+      {
+        "given": "Andra Valentina",
+        "family": "Krauze"
+      }
+    ],
+    "title": "Who Does What? Archetypes of Roles Assigned to LLMs During Human-AI Decision-Making",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3772318.3791428",
+    "container-title": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "page": "1–30",
+    "note": "Article 920",
+    "DOI": "10.1145/3772318.3791428"
+  },
+  {
+    "id": "f192_ref_003",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Linda",
+        "family": "Drupsteen"
+      },
+      {
+        "given": "Frank W.",
+        "family": "Guldenmund"
+      }
+    ],
+    "title": "What Is Learning? A Review of the Safety Literature to Define Learning from Incidents, Accidents and Disasters",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/1468-5973.12039",
+    "container-title": "Journal of Contingencies and Crisis Management",
+    "volume": "22",
+    "issue": "2",
+    "page": "81–96",
+    "DOI": "10.1111/1468-5973.12039"
+  },
+  {
+    "id": "f192_ref_004",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Linda",
+        "family": "Drupsteen"
+      },
+      {
+        "given": "Jop",
+        "family": "Groeneweg"
+      },
+      {
+        "given": "Gerard I. J. M.",
+        "family": "Zwetsloot"
+      }
+    ],
+    "title": "Critical Steps in Learning From Incidents: Using Learning Potential in the Process From Reporting an Incident to Accident Prevention",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1080/10803548.2013.11076966",
+    "container-title": "International Journal of Occupational Safety and Ergonomics",
+    "volume": "19",
+    "issue": "1",
+    "page": "63–77",
+    "DOI": "10.1080/10803548.2013.11076966"
+  },
+  {
+    "id": "f192_ref_005",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Thomas",
+        "family": "Ellwart"
+      },
+      {
+        "given": "Udo",
+        "family": "Konradt"
+      },
+      {
+        "given": "Oliver",
+        "family": "Rack"
+      }
+    ],
+    "title": "Team Mental Models of Expertise Location: Validation of a Field Survey Measure",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1177/1046496414521303",
+    "container-title": "Small Group Research",
+    "volume": "45",
+    "issue": "2",
+    "page": "119–153",
+    "DOI": "10.1177/1046496414521303"
+  },
+  {
+    "id": "f192_ref_006",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Junfeng",
+        "family": "Guan"
+      },
+      {
+        "given": "Zixuan",
+        "family": "Yan"
+      },
+      {
+        "given": "Albert P. C.",
+        "family": "Chan"
+      },
+      {
+        "given": "Tracy N. Y.",
+        "family": "Choi"
+      },
+      {
+        "given": "Jackie",
+        "family": "Yang"
+      }
+    ],
+    "title": "Factors Affecting Learning from Incidents: A Cross-Industry Review",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jlp.2024.105297",
+    "container-title": "Journal of Loss Prevention in the Process Industries",
+    "volume": "89",
+    "page": "105297",
+    "DOI": "10.1016/j.jlp.2024.105297"
+  },
+  {
+    "id": "f192_ref_007",
+    "type": "book",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Hollnagel"
+      }
+    ],
+    "title": "Safety-II in Practice: Developing the Resilience Potentials",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4324/9781315201023",
+    "publisher": "Routledge",
+    "DOI": "10.4324/9781315201023"
+  },
+  {
+    "id": "f192_ref_008",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mohammad Hossein",
+        "family": "Karimi"
+      },
+      {
+        "given": "Doug",
+        "family": "Smith"
+      },
+      {
+        "given": "Vahid",
+        "family": "Salehi"
+      }
+    ],
+    "title": "Resilience Measurement in Socio-Technical Systems: A Systematic Review",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.ress.2026.112816",
+    "container-title": "Reliability Engineering & System Safety",
+    "page": "112816",
+    "DOI": "10.1016/j.ress.2026.112816"
+  },
+  {
+    "id": "f192_ref_009",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Dominique",
+        "family": "Kost"
+      },
+      {
+        "given": "Thorvald",
+        "family": "Hærem"
+      },
+      {
+        "given": "Brian",
+        "family": "Pentland"
+      }
+    ],
+    "title": "Transactive Memory Systems and Team Performance: The Mediating Role of Routines",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/icc/dtaf062",
+    "container-title": "Industrial and Corporate Change",
+    "volume": "35",
+    "issue": "4",
+    "page": "955–982",
+    "DOI": "10.1093/icc/dtaf062"
+  },
+  {
+    "id": "f192_ref_010",
+    "type": "paper-conference",
+    "author": [
+      {
+        "given": "Christine P.",
+        "family": "Lee"
+      },
+      {
+        "given": "Min Kyung",
+        "family": "Lee"
+      },
+      {
+        "given": "Bilge",
+        "family": "Mutlu"
+      }
+    ],
+    "title": "From Tool to Agent: How Worker Needs Reorganize Across the Agentic Roles of Workplace AI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3841580.3841599",
+    "container-title": "Proceedings of the 14th International Conference on Human-Agent Interaction",
+    "page": "420–429",
+    "DOI": "10.1145/3841580.3841599"
+  },
+  {
+    "id": "f192_ref_011",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "James G.",
+        "family": "March"
+      },
+      {
+        "given": "Lee S.",
+        "family": "Sproull"
+      },
+      {
+        "given": "Michal",
+        "family": "Tamuz"
+      }
+    ],
+    "title": "Learning from Samples of One or Fewer",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1287/orsc.2.1.1",
+    "container-title": "Organization Science",
+    "volume": "2",
+    "issue": "1",
+    "page": "1–13",
+    "DOI": "10.1287/orsc.2.1.1"
+  },
+  {
+    "id": "f192_ref_012",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Bradley",
+        "family": "Morrison"
+      }
+    ],
+    "title": "The Problem with Workarounds Is That They Work: The Persistence of Resource Shortages",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.jom.2015.07.008",
+    "container-title": "Journal of Operations Management",
+    "volume": "39–40",
+    "page": "79–91",
+    "DOI": "10.1016/j.jom.2015.07.008"
+  },
+  {
+    "id": "f192_ref_013",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Raja",
+        "family": "Parasuraman"
+      },
+      {
+        "given": "Thomas B.",
+        "family": "Sheridan"
+      },
+      {
+        "given": "Christopher D.",
+        "family": "Wickens"
+      }
+    ],
+    "title": "A Model for Types and Levels of Human Interaction with Automation",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/3468.844354",
+    "container-title": "IEEE Transactions on Systems, Man, and Cybernetics, Part A: Systems and Humans",
+    "volume": "30",
+    "issue": "3",
+    "page": "286–297",
+    "DOI": "10.1109/3468.844354"
+  },
+  {
+    "id": "f192_ref_014",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Nelson P.",
+        "family": "Repenning"
+      },
+      {
+        "given": "John D.",
+        "family": "Sterman"
+      }
+    ],
+    "title": "Nobody Ever Gets Credit for Fixing Problems That Never Happened: Creating and Sustaining Process Improvement",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.2307/41166101",
+    "container-title": "California Management Review",
+    "volume": "43",
+    "issue": "4",
+    "page": "64–88",
+    "DOI": "10.2307/41166101"
+  },
+  {
+    "id": "f192_ref_015",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Nelson P.",
+        "family": "Repenning"
+      },
+      {
+        "given": "John D.",
+        "family": "Sterman"
+      }
+    ],
+    "title": "Capability Traps and Self-Confirming Attribution Errors in the Dynamics of Process Improvement",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.2307/3094806",
+    "container-title": "Administrative Science Quarterly",
+    "volume": "47",
+    "issue": "2",
+    "page": "265–295",
+    "DOI": "10.2307/3094806"
+  },
+  {
+    "id": "f192_ref_016",
+    "type": "paper-conference",
+    "author": [
+      {
+        "given": "Quan",
+        "family": "Shi"
+      },
+      {
+        "given": "Carlos E.",
+        "family": "Jimenez"
+      },
+      {
+        "given": "Shunyu",
+        "family": "Yao"
+      },
+      {
+        "given": "Nick",
+        "family": "Haber"
+      },
+      {
+        "given": "Diyi",
+        "family": "Yang"
+      },
+      {
+        "given": "Karthik",
+        "family": "Narasimhan"
+      }
+    ],
+    "title": "When Models Know More Than They Can Explain: Quantifying Knowledge Transfer in Human-AI Collaboration",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.52202/085713-3512",
+    "container-title": "Advances in Neural Information Processing Systems",
+    "volume": "38",
+    "DOI": "10.52202/085713-3512"
+  },
+  {
+    "id": "f192_ref_017",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Michael A.",
+        "family": "Stoto"
+      },
+      {
+        "given": "Christopher",
+        "family": "Nelson"
+      },
+      {
+        "given": "Rachael",
+        "family": "Piltch-Loeb"
+      },
+      {
+        "given": "Landry Ndriko",
+        "family": "Mayigane"
+      },
+      {
+        "given": "Frederik",
+        "family": "Copper"
+      },
+      {
+        "given": "Stella",
+        "family": "Chungong"
+      }
+    ],
+    "title": "Getting the Most from After Action Reviews to Improve Global Health Security",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1186/s12992-019-0500-z",
+    "container-title": "Globalization and Health",
+    "volume": "15",
+    "page": "58",
+    "DOI": "10.1186/s12992-019-0500-z"
+  },
+  {
+    "id": "f192_ref_018",
+    "type": "manuscript",
+    "author": [
+      {
+        "given": "Christoph",
+        "family": "Trattner"
+      }
+    ],
+    "title": "Epistemic Transfer in AI-Assisted Verification: A Framework and Evaluation Protocol",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.48550/arXiv.2608.08882",
+    "note": "arXiv:2608.08882, version 5",
+    "DOI": "10.48550/arXiv.2608.08882"
+  },
+  {
+    "id": "f192_ref_019",
+    "type": "manuscript",
+    "author": [
+      {
+        "given": "Christoph",
+        "family": "Trattner"
+      },
+      {
+        "given": "Tobias Jovall",
+        "family": "Wessel"
+      },
+      {
+        "given": "Yelyzaveta",
+        "family": "Lysova"
+      },
+      {
+        "given": "Alain",
+        "family": "Starke"
+      }
+    ],
+    "title": "How AI Interface Design Shapes Independent Judgment After Assistance Is Removed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.christophtrattner.info/pubs/Trattner_et_al_AI_Interface_Design_Preprint.pdf",
+    "note": "Preprint"
+  },
+  {
+    "id": "f192_ref_020",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Anita L.",
+        "family": "Tucker"
+      },
+      {
+        "given": "Amy C.",
+        "family": "Edmondson"
+      }
+    ],
+    "title": "Why Hospitals Don’t Learn from Failures: Organizational and Psychological Dynamics That Inhibit System Change",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.2307/41166165",
+    "container-title": "California Management Review",
+    "volume": "45",
+    "issue": "2",
+    "page": "55–72",
+    "DOI": "10.2307/41166165"
+  },
+  {
+    "id": "f192_ref_021",
+    "type": "paper-conference",
+    "author": [
+      {
+        "given": "Rosina",
+        "family": "Weber"
+      },
+      {
+        "given": "Leonard",
+        "family": "Breslow"
+      },
+      {
+        "given": "Nabil",
+        "family": "Sandhu"
+      }
+    ],
+    "title": "On the Technological, Human, and Managerial Issues in Sharing Organizational Lessons",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "URL": "https://cdn.aaai.org/FLAIRS/2001/FLAIRS01-065.pdf",
+    "container-title": "Proceedings of the Fourteenth International Florida Artificial Intelligence Research Society Conference",
+    "page": "334–338",
+    "publisher": "AAAI Press"
+  },
+  {
+    "id": "f192_ref_022",
+    "type": "manuscript",
+    "author": [
+      {
+        "given": "Negin",
+        "family": "Yazdani Motlagh"
+      },
+      {
+        "given": "Negar",
+        "family": "Yazdani Motlagh"
+      },
+      {
+        "given": "Lewis",
+        "family": "Tseng"
+      }
+    ],
+    "title": "Dynamic Complementarity in Human–LLM Collaboration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://ci.acm.org/2026/pdf/CI_2026_and_HCOMP_2026_camera_ready_XXX53.pdf",
+    "note": "HCOMP/Collective Intelligence 2026 poster and submitted manuscript"
+  }
+]
