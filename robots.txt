@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bradpierce.ai/evaluating-ai-assistance-by-what-the-system-can-do-next/sitemap.xml

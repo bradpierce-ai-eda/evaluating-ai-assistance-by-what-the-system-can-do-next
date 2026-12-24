@@ -1,0 +1,47 @@
+{
+  "title": "Evaluating AI Assistance by What the System Can Do Next",
+  "authors": [
+    {
+      "name": "Brad Pierce",
+      "orcid": "https://orcid.org/0009-0009-7427-2969"
+    }
+  ],
+  "publication_date": "2026-12-23",
+  "version": "v1",
+  "resource_type": "Report",
+  "doi": "10.5281/zenodo.25581675",
+  "zenodo_record": "https://zenodo.org/records/25581675",
+  "concept_doi": "10.5281/zenodo.25581674",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "copyright": "© 2026 Brad Pierce",
+  "language": "en",
+  "abstract": "AI assistance is usually evaluated by what it helps a person or team accomplish now. That captures the immediate result. It doesn’t tell us what the continuing working system can do next. That system includes people, AI and tools working together. Depending on the setting, it may also include tests, procedures, stored knowledge, decision authority, triggers and ways to verify results. Assistance can improve today’s result while leaving the system no more capable than it was before the assistance. It can also produce reusable tests, procedures, examples, or detection mechanisms that improve later response, adaptation, or prevention.\n\nThis paper separates four things that evaluations often treat as one: the immediate task result, what the system can do later, how that later capability differs from a declared starting point or comparison condition, and how much of the observed capability change can be attributed to the assistance. Building capability is work a system may choose when later capability matters; it isn’t a fifth thing being evaluated.\n\nThe paper also distinguishes total task capability from technical capital: the reusable tests, procedures, examples, detection mechanisms, and stored knowledge left behind. A specified AI-inclusive system has real task capability when it meets its performance contract, even if a powerful model reconstructs the answer without using retained capital. Activation and technical capital are separate questions. Here, activation means whether retained resources can be found and used when needed.\n\nA later-capability claim must name the system, the future actions that matter, the conditions in which the system must perform them, and the evidence that would support the claim. Useful evidence includes reliable performance on related future tasks, realistic activation, transfer across related tasks or configurations, continuity after failure, control over the system’s actions and decisions, independent verification, and recognition of when stored knowledge applies.\n\nThe aim isn’t to require AI to teach people, preserve every unaided human skill, or leave an artifact after every task. It’s to make clear what is being evaluated and what is being claimed. When only the immediate result matters, measure it and stop. When later capability matters, decide how much to invest in capability-building and testing in proportion to recurrence, consequence, responsibility, strategic importance, cost, and dependency risk. Then test what the declared working system can reliably do next under realistic conditions and over time.",
+  "keywords": [
+    "sociotechnical systems",
+    "AI assistance",
+    "AI evaluation",
+    "future capability",
+    "technical capital",
+    "human-AI systems",
+    "organizational learning",
+    "capability measurement"
+  ],
+  "controlled_subject": {
+    "label": "Artificial intelligence",
+    "id": "euroscivoc:297"
+  },
+  "article_url": "https://bradpierce.ai/evaluating-ai-assistance-by-what-the-system-can-do-next/",
+  "pdf_url": "https://bradpierce.ai/evaluating-ai-assistance-by-what-the-system-can-do-next/evaluating-ai-assistance-by-what-the-system-can-do-next.pdf",
+  "citation_scope": [
+    "This report develops a proposed evaluation framework for the future capability of continuing sociotechnical working systems that include people, AI and tools. Its contribution concerns the immediate task result, later capability, change relative to a comparison condition, the effect of assistance, retained technical capital and activation.",
+    "The report is an appropriate citation for these distinctions, the proposed evaluation method and its constructed compiler case. The constructed case illustrates the framework, and the cited empirical results retain their attribution to their original sources. The combined framework is a proposal whose general validity remains to be tested.",
+    "The DOI-linked Zenodo report is the canonical publication. Preferred citation: Pierce, Brad. (2026). Evaluating AI Assistance by What the System Can Do Next. Zenodo. https://doi.org/10.5281/zenodo.25581675."
+  ],
+  "pdf": {
+    "filename": "evaluating-ai-assistance-by-what-the-system-can-do-next.pdf",
+    "bytes": 618943,
+    "sha256": "db9dfe85a2dc144914dcdc6cb7ae621303c01524cb0b77c60742ee050e596e7f",
+    "pages": 22
+  }
+}

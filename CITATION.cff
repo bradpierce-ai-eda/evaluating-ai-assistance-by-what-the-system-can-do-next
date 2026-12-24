@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "The DOI-linked Zenodo report is the canonical publication."
+title: "Evaluating AI Assistance by What the System Can Do Next"
+authors:
+  - family-names: Pierce
+    given-names: Brad
+    orcid: "https://orcid.org/0009-0009-7427-2969"
+date-released: "2026-12-23"
+version: "v1"
+doi: "10.5281/zenodo.25581675"
+url: "https://zenodo.org/records/25581675"
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: generic
+  title: "Evaluating AI Assistance by What the System Can Do Next"
+  authors:
+    - family-names: Pierce
+      given-names: Brad
+      orcid: "https://orcid.org/0009-0009-7427-2969"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25581675"
+  url: "https://doi.org/10.5281/zenodo.25581675"
